@@ -1,0 +1,45 @@
+# Datasets & data caches
+dataset/
+clean_dataset/
+unseen_test_set/
+
+# Pre-trained weights & checkpoints
+downloaded_weights/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Training outputs / experiment tracking
+runs/
+mlruns/
+mlartifacts/
+wandb/
+
+# Python virtual environments
+virenv/
+venv/
+env/
+.venv/
+
+# Python bytecode / build artefacts
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editor / OS cruft
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Claude Code session state
+.claude/
+
+# Logs
+*.log

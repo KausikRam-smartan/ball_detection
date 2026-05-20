@@ -1,0 +1,7 @@
+path: /home/smartan5070/Downloads/ball_detection/dataset/cricket_ball/cricket_ball_data
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: cricketBall
