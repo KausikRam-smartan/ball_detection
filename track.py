@@ -11,7 +11,7 @@ from ultralytics import YOLO
 ROOT = Path(__file__).resolve().parent
 
 # >>> EDIT THIS to switch models between runs <<<
-MODEL_PATH = ROOT / "downloaded_weights" / "model_1.pt"
+MODEL_PATH = ROOT / "downloaded_weights" / "model_4.pt"
 
 DEFAULT_WEIGHTS = MODEL_PATH
 DEFAULT_SOURCE  = ROOT / "unseen_test_set" / "main2_1.mp4"

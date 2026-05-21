@@ -58,6 +58,7 @@ def parse_args():
     p.add_argument("--name", default="cricket_ball")
     p.add_argument("--resume", action="store_true")
     p.add_argument("--patience", type=int, default=30, help="early-stopping patience (0 to disable)")
+    p.add_argument("--seed", type=int, default=0, help="random seed (same value -> reproducible training)")
     p.add_argument("--cache", default="ram",
                    help="ultralytics cache mode: 'ram' (default), 'disk', or 'false' to disable")
     p.add_argument("--mlflow-uri", default=str(ROOT / "mlruns"), help="MLflow tracking URI (file path or http://...)")
@@ -128,15 +129,17 @@ def main():
         name=args.name,
         resume=args.resume,
         patience=args.patience,
+        seed=args.seed,
+        deterministic=True,
         cos_lr=True,
         # Cache dataset in RAM — decode images once, not every epoch.
         # Biggest single CPU-thermal saver for our box.
         cache=cache_val,
         # cricket balls are small + uniformly red — keep flips, ease colour jitter.
         # HSV/mosaic/mixup are CPU-heavy; keep them low.
-        hsv_h=0.0,
+        hsv_h=0.5,
         hsv_s=0.3,
-        hsv_v=0.2,
+        hsv_v=0.5,
         fliplr=0.5,
         flipud=0.0,
         mosaic=0.0,
