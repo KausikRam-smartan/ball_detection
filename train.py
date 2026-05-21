@@ -141,7 +141,7 @@ def main():
         hsv_s=0.3,
         hsv_v=0.5,
         fliplr=0.5,
-        flipud=0.0,
+        flipud=0.5,
         mosaic=0.0,
         close_mosaic=0,
         mixup=0.0,
